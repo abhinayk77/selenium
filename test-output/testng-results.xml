@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-18T23:02:37 IST" name="Default Suite" finished-at="2025-09-18T23:02:57 IST" duration-ms="20329">
+    <groups>
+    </groups>
+    <test started-at="2025-09-18T23:02:37 IST" name="Selenium_STAD" finished-at="2025-09-18T23:02:57 IST" duration-ms="20329">
+      <class name="Day19.invocationcount">
+        <test-method signature="testMethod()[pri:0, instance:Day19.invocationcount@5158b42f]" started-at="2025-09-18T23:02:37 IST" name="testMethod" finished-at="2025-09-18T23:02:45 IST" duration-ms="8327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMethod -->
+        <test-method signature="testMethod()[pri:0, instance:Day19.invocationcount@5158b42f]" started-at="2025-09-18T23:02:45 IST" name="testMethod" finished-at="2025-09-18T23:02:50 IST" duration-ms="4380" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMethod -->
+        <test-method signature="testMethod()[pri:0, instance:Day19.invocationcount@5158b42f]" started-at="2025-09-18T23:02:50 IST" name="testMethod" finished-at="2025-09-18T23:02:53 IST" duration-ms="3747" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMethod -->
+        <test-method signature="testMethod()[pri:0, instance:Day19.invocationcount@5158b42f]" started-at="2025-09-18T23:02:53 IST" name="testMethod" finished-at="2025-09-18T23:02:57 IST" duration-ms="3792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMethod -->
+      </class> <!-- Day19.invocationcount -->
+    </test> <!-- Selenium_STAD -->
+  </suite> <!-- Default Suite -->
+</testng-results>
